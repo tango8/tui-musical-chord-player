@@ -1,7 +1,7 @@
 # TUI Chord Player
 
-Written in go
-To facilitate TUI music enjoyers in getting harmonic ideas out easily.
+Written in Go
+to facilitate TUI music enjoyers in getting harmonic ideas out easily.
 
 ## Instructions
 
